@@ -821,6 +821,7 @@ export default function CampoutDetail() {
             meals={campout.meals || []}
             participatingFamilies={participatingFamilyIds}
             allFamilies={allFamilies}
+            currentUserId={currentUser.uid}
             onUpdate={saveMeals}
           />
         </section>
